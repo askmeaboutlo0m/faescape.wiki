@@ -86,7 +86,7 @@ As an example, here's my Itaku configuration:
 
 15. Wait for everything to get posted. If you need to interrupt it, go to the `Scheduled` tab and hit `Unschedule All`. **Do not** import the next chunk until it's all done, otherwise you might get big slowdowns from too many submissions being inside of PostyBirb at once and might cause the ordering to get messed up in some cases.
 
-16. Once the first chunk is posted, move on to the next ones until your gallery is mirrored.
+16. Once the first chunk is posted, import the next one and repeat until your gallery is all mirrored.
 
 
 # 3. Epilog
