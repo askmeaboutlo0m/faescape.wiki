@@ -93,6 +93,6 @@ As an example, here's my Itaku configuration:
 
 If you need help, send me a message somewhere. Please don't use the official PostyBirb Discord for it, but you can find me there and send me a DM.
 
-If you want to thank me, go use [Drawpile](https://drawpile.net/), it's the multiplayer drawing program I develop and the upcoming beta release will be very cool and will need testing. There's no way to donate to the project right now, but maybe later.
+If you want to thank me, go use [Drawpile](https://drawpile.net/), it's the multiplayer drawing program I develop and there's a new beta release out that's very cool and needs testing. There's no way to donate to the project right now, but maybe later.
 
 If you want to say thanks to the author of PostyBirb, you can [donate to them here](https://www.postybirb.com/donate.html).
