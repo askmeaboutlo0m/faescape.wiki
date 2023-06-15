@@ -89,7 +89,7 @@ As an example, here's my Itaku configuration:
 16. Once the first chunk is posted, import the next one and repeat until your gallery is all mirrored.
 
 
-# 3. Epilog
+## 3. Epilog
 
 If you need help, send me a message somewhere. Please don't use the official PostyBirb Discord for it, but you can find me there and send me a DM.
 
