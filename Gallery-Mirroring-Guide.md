@@ -44,9 +44,9 @@ The first step is to download everything from your FurAffinity gallery, includin
 
 To re-upload stuff to other sites, PostyBirb is used. It's a program meant for cross-posting to various art galleries, a full list can be found [on their homepage](https://www.postybirb.com/). It's not really intended for bulk uploads of this kind of scale, but I've co-opted it into working. After doing your gallery import with it, you can continue using PostyBirb to cross-post stuff to multiple sites.
 
-1. Grab [this custom version of PostyBirb](https://github.com/askmeaboutlo0m/postybirb-plus/releases). Pick the latest release on that page. The official version will **not** work because it doesn't have the bulk import functionality yet. It might be integrated soon. Again, on Windows, there's a pre-built version, on other platforms you'll have to set it up yourself.
+1. Get PostyBirb+ 3.X from <https://www.postybirb.com/download.html>. If you already have it, you might have to update it, version 3.1.22 or later is required.
 
-2. Run PostyBirb. Read the warning and accept it. Dismiss the warning that it couldn't update, if needed.
+2. Run PostyBirb. If this is the first time you run it, read the notice it shows you and accept it.
 
 3. On the left, look at the `Settings` and adjust them to your liking. For example, you might want to turn off the PostyBirb advertising added by default, turn on tag search or switch the theme to dark mode. To get out of the settings, click on the X at the top-right.
 
