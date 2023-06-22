@@ -39,7 +39,12 @@ The first step is to download everything from your FurAffinity gallery, includin
 
 8. Click on `Split Archive for PostyBirb` and it will separate your archive into chunks. You can now close the program.
 
-**Note:** you can also use SpottedSqueak's FA-Gallery-Downloader instead of following the above steps. It might be easier to use and gives the same kind of result that you can use in step 2. You can get it here: <https://github.com/SpottedSqueak/FA-Gallery-Downloader/releases>
+
+## 1a. Alternative Archiving Program
+
+You can also use SpottedSqueak's FA-Gallery-Downloader instead of following the above steps. It's probably easier to use and should give the same kind of results that you can use in step 2. You can get it here: <https://github.com/SpottedSqueak/FA-Gallery-Downloader/releases>
+
+Don't download your gallery with both fa_archive and FA-Gallery-Downloader, pick one of the programs.
 
 
 ## 2. Reposting to Other Sites
