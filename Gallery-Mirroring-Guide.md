@@ -9,6 +9,13 @@ You need a computer running Windows, macOS or Linux. Windows 8, 8.1, 10 and 11 s
 
 The first step is to download everything from your FurAffinity gallery, including titles, descriptions, keywords etc.
 
+There's two options here. You can either use my tool, fa_archive, or SpottedSqueak's tool, FA-Gallery-Downloader. Both will give you the same results that you can use in step 2. SpottedSqueak's tool is probably nicer.
+
+Continue with [section 1a for fa_archive](#1a-archiving-with-fa_archive) or [section 1b for FA-Gallery-Downloader](#1b-archiving-with-fa-gallery-downloader). Don't do both, you only need to download your gallery once.
+
+
+### 1a. Archiving with fa_archive
+
 1. Make sure your FurAffinity account is in the correct mode. On [the account settings page](https://www.furaffinity.net/controls/settings/), under `Account Personalization`, the "Template" must be set to `Modern`, *not* `Classic`. Otherwise the downloader gets confused and will tell you that you're not logged in.
 
 2. Grab the `fa_archive` archiving program from [the releases section](https://github.com/askmeaboutlo0m/faescape/releases). Just pick the latest release. If you're on Windows, there's an executable to download. On Linux and macOS, you do it the "normal" way as described [in the README](https://github.com/askmeaboutlo0m/faescape/blob/main/README.md).
@@ -39,12 +46,18 @@ The first step is to download everything from your FurAffinity gallery, includin
 
 8. Click on `Split Archive for PostyBirb` and it will separate your archive into chunks. You can now close the program.
 
+9. Proceed with [section 2](#2-reposting-to-other-sites).
 
-## 1a. Alternative Archiving Program
 
-You can also use SpottedSqueak's FA-Gallery-Downloader instead of following the above steps. It's probably easier to use and should give the same kind of results that you can use in step 2. You can get it here: <https://github.com/SpottedSqueak/FA-Gallery-Downloader/releases>
+## 1b. Archiving with FA-Gallery-Downloader
 
-Don't download your gallery with both fa_archive and FA-Gallery-Downloader, pick one of the programs.
+If you already did section 1a, go to [section 2](#2-reposting-to-other-sites) instead. You don't need to download your gallery twice.
+
+1. Get the program here: <https://github.com/SpottedSqueak/FA-Gallery-Downloader/releases>
+
+2. Use it to download your gallery and export it for PostyBirb. I think it's mostly self-explanatory.
+
+3. Proceed with [section 2](#2-reposting-to-other-sites).
 
 
 ## 2. Reposting to Other Sites
